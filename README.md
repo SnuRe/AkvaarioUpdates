@@ -26,5 +26,6 @@ Tarvitset puhelimen tai tabletin, jossa on Android 8 tai uudempi.
 ## Hyvä tietää
 
 - Ohjaimeen voi olla yhteydessä yksi laite kerrallaan.
-- Sovellus kertoo itse, kun uusi versio on saatavilla.
+- Sovellus kertoo itse, kun uusi versio on saatavilla. Android pyytää ensimmäisessä päivityksessä luvan: paina **Asetukset**, salli asennus Akvaariolle ja palaa takaisin.
+- Sovelluksen yläreunassa on **Ohje** yleisimpiin tilanteisiin.
 - Sovellusta voi kokeilla ilman ohjainta: valitse laitteeksi **Simulaattori** ja paina **Yhdistä**.
